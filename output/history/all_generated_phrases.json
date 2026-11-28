@@ -8182,7 +8182,28 @@
       "transliteration": "An diao thao rai khrap",
       "category": "Numbers",
       "generated_at": "2026-11-28T07:51:50.821736"
+    },
+    {
+      "english": "I’m in a good mood today.",
+      "thai": "วันนี้อารมณ์ดีมาก",
+      "transliteration": "Wan-ni a-rom dee maak",
+      "category": "Joy",
+      "generated_at": "2026-11-28T16:59:12.344249"
+    },
+    {
+      "english": "You make my heart feel light.",
+      "thai": "เธอทำให้ใจเบาสบาย",
+      "transliteration": "Thoe tham hai jai bao sa-bai",
+      "category": "Joy",
+      "generated_at": "2026-11-28T16:59:12.344263"
+    },
+    {
+      "english": "I can’t stop smiling right now.",
+      "thai": "ตอนนี้ยิ้มไม่หยุดเลย",
+      "transliteration": "Ton-ni yim mai-yud loei",
+      "category": "Joy",
+      "generated_at": "2026-11-28T16:59:12.344266"
     }
   ],
-  "last_updated": "2026-11-28T07:51:50.821738"
+  "last_updated": "2026-11-28T16:59:12.344268"
 }
