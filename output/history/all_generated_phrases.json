@@ -8245,7 +8245,28 @@
       "transliteration": "Mai pen rai na, rao khao chai loei",
       "category": "Kindness",
       "generated_at": "2026-11-29T07:30:11.854917"
+    },
+    {
+      "english": "I'd like something light to eat.",
+      "thai": "ขออาหารเบาๆ หน่อยนะคะ",
+      "transliteration": "Kho aa-haan bao-bao noi na kha",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T17:00:28.214621"
+    },
+    {
+      "english": "How much is this dish?",
+      "thai": "จานนี้ราคาเท่าไหร่คะ",
+      "transliteration": "Jaan ni raa-khaa thao-rai kha",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T17:00:28.214634"
+    },
+    {
+      "english": "Can I have it less salty, please?",
+      "thai": "ขอรสไม่เค็มหน่อยได้ไหมคะ",
+      "transliteration": "Kho rot mai-khem noi dai mai kha",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T17:00:28.214635"
     }
   ],
-  "last_updated": "2026-11-29T07:30:11.854920"
+  "last_updated": "2026-11-29T17:00:28.214637"
 }
