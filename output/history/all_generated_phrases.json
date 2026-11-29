@@ -8224,7 +8224,28 @@
       "transliteration": "Jai di kap tua eng duai na",
       "category": "Positive Life",
       "generated_at": "2026-11-28T22:31:25.142697"
+    },
+    {
+      "english": "You’ve got this, I’m cheering.",
+      "thai": "คุณทำได้เลยนะ, เราสู้ไปกับคุณ",
+      "transliteration": "Kun tham dai loei na, rao suu pai kap khun",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T07:30:11.854883"
+    },
+    {
+      "english": "Take your time, no need to rush.",
+      "thai": "ค่อยๆทำก็ได้นะ, ไม่ต้องรีบ",
+      "transliteration": "Khoi khoi tham ko dai na, mai tong rib",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T07:30:11.854901"
+    },
+    {
+      "english": "It’s okay, I understand how you feel.",
+      "thai": "ไม่เป็นไรนะ, เราเข้าใจเลย",
+      "transliteration": "Mai pen rai na, rao khao chai loei",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T07:30:11.854917"
     }
   ],
-  "last_updated": "2026-11-28T22:31:25.142699"
+  "last_updated": "2026-11-29T07:30:11.854920"
 }
