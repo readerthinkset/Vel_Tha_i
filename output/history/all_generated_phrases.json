@@ -8266,7 +8266,28 @@
       "transliteration": "Kho rot mai-khem noi dai mai kha",
       "category": "Restaurant",
       "generated_at": "2026-11-29T17:00:28.214635"
+    },
+    {
+      "english": "Right now, just breathe and settle.",
+      "thai": "ตอนนี้ หายใจเบาๆ แล้วค่อยๆนิ่ง",
+      "transliteration": "Ton-ni haai-jai-bao-bao laeo khoi-khoi nung",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T22:43:39.569891"
+    },
+    {
+      "english": "Let your shoulders loosen, a little.",
+      "thai": "ผ่อนไหล่ลงนิดหนึ่งก็พอ",
+      "transliteration": "Phon lai-lung nit neung gor por",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T22:43:39.569902"
+    },
+    {
+      "english": "Softly relax your face and jaw.",
+      "thai": "คลายหน้า คลายกรามลงหน่อย",
+      "transliteration": "Khlaai-naa khlaai-gram long noi",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-29T22:43:39.569904"
     }
   ],
-  "last_updated": "2026-11-29T17:00:28.214637"
+  "last_updated": "2026-11-29T22:43:39.569906"
 }
