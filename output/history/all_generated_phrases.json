@@ -8350,7 +8350,28 @@
       "transliteration": "Yang ngai gor bpai tor maae nueai",
       "category": "Self Improvement",
       "generated_at": "2026-12-01T06:57:47.978384"
+    },
+    {
+      "english": "Good evening, I need some help.",
+      "thai": "สวัสดีค่ะ",
+      "transliteration": "Sa-wat-dee kha/khrap kǒ khwaam chûay-lʉa-y yàang-nòi dâi mái kha/khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:10:09.465219"
+    },
+    {
+      "english": "Where’s the bathroom, please?",
+      "thai": "ห้องน้ำอยู่ที่ไหนคะ",
+      "transliteration": "Hǭng-náam yùu thîi nǎi kha/khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:10:09.465234"
+    },
+    {
+      "english": "Do you have a room available tonight?",
+      "thai": "คืนนี้มีห้องว่างไหมคะ",
+      "transliteration": "Khʉ̄n-níi mii hǭng wâang mái kha/khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:10:09.465236"
     }
   ],
-  "last_updated": "2026-12-01T06:57:47.978386"
+  "last_updated": "2026-12-01T16:10:09.465238"
 }
