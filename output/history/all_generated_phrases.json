@@ -8413,7 +8413,28 @@
       "transliteration": "Khɔ̌o du klâi-klâi nòi dâi mái khrá",
       "category": "Shopping",
       "generated_at": "2026-12-02T14:02:25.116924"
+    },
+    {
+      "english": "Can I check the time, please?",
+      "thai": "ขอเวลาได้ไหมคะ",
+      "transliteration": "Kho welaa dai mai kha",
+      "category": "Time",
+      "generated_at": "2026-12-02T21:36:24.075467"
+    },
+    {
+      "english": "Do you have the time, by any chance?",
+      "thai": "พอมีเวลาไหม",
+      "transliteration": "Phor mee welaa mai",
+      "category": "Time",
+      "generated_at": "2026-12-02T21:36:24.075481"
+    },
+    {
+      "english": "It’s still early, don’t worry.",
+      "thai": "ยังไม่สาย ไม่ต้องกังวล",
+      "transliteration": "Yang mai sai mai dtong kang-won",
+      "category": "Time",
+      "generated_at": "2026-12-02T21:36:24.075482"
     }
   ],
-  "last_updated": "2026-12-02T14:02:25.116925"
+  "last_updated": "2026-12-02T21:36:24.075483"
 }
