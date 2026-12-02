@@ -8392,7 +8392,28 @@
       "transliteration": "Thâa man yâak, gôr hǎai-jai lʉʉk lɛ́ɛo bpai dtɔ̀ɔ",
       "category": "Inspiration",
       "generated_at": "2026-12-02T05:55:36.170826"
+    },
+    {
+      "english": "Do you have it in stock right now?",
+      "thai": "ตอนนี้มีของพร้อมส่งไหมคะ",
+      "transliteration": "Dtɔn-níi mii khɔ̌ng phráwm sòng mái khrá",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:02:25.116905"
+    },
+    {
+      "english": "This fits nicely, I’ll try another one.",
+      "thai": "ใส่แล้วพอดี เดี๋ยวขอลองอีกตัว",
+      "transliteration": "Sài lɛ́w phɔ̀o-dii, dǐeo kǎw lɔɔng ìik dtua",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:02:25.116922"
+    },
+    {
+      "english": "Can I see it up close?",
+      "thai": "ขอดูใกล้ๆ หน่อยได้ไหมคะ",
+      "transliteration": "Khɔ̌o du klâi-klâi nòi dâi mái khrá",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T14:02:25.116924"
     }
   ],
-  "last_updated": "2026-12-02T05:55:36.170828"
+  "last_updated": "2026-12-02T14:02:25.116925"
 }
