@@ -8455,7 +8455,28 @@
       "transliteration": "Plôi hai wan-nîi phâan pai, chan oh-khe ná",
       "category": "Inner Peace",
       "generated_at": "2026-12-03T10:23:10.097581"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "thai": "สวัสดีตอนเช้านะ ขอให้วันนี้ดีนะ",
+      "transliteration": "Sà-wàt-dee dton-chee ná khǎaw hǎi wan-nee dee ná",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T19:18:56.121308"
+    },
+    {
+      "english": "Good evening, are you free now?",
+      "thai": "สวัสดีตอนเย็น คุณว่างตอนนี้ไหม",
+      "transliteration": "Sà-wàt-dee dton-yen khun wâang dton-níi mǎi",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T19:18:56.121324"
+    },
+    {
+      "english": "Sorry, I’m late, my bad.",
+      "thai": "ขอโทษนะ มาสายเอง",
+      "transliteration": "Khǎaw-thôot ná maa-saai เอง",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T19:18:56.121326"
     }
   ],
-  "last_updated": "2026-12-03T10:23:10.097583"
+  "last_updated": "2026-12-03T19:18:56.121327"
 }
