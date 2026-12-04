@@ -8497,7 +8497,28 @@
       "transliteration": "Khopkhun na rao seung jai nai khwam dtang jai",
       "category": "Gratitude",
       "generated_at": "2026-12-04T01:07:33.764649"
+    },
+    {
+      "english": "Take it easy, it’s still early.",
+      "thai": "ใจเย็นๆ นะ ยังไม่สาย",
+      "transliteration": "Jai yen yen na yang mai sai",
+      "category": "Patience",
+      "generated_at": "2026-12-04T17:11:16.525472"
+    },
+    {
+      "english": "It’s fine, we’ll do it slowly.",
+      "thai": "ไม่เป็นไร เดี๋ยวเราค่อยๆ ทำ",
+      "transliteration": "Mai pen rai diao rao khoi khoi tham",
+      "category": "Patience",
+      "generated_at": "2026-12-04T17:11:16.525487"
+    },
+    {
+      "english": "Wait a bit, don’t force it.",
+      "thai": "รอหน่อยนะ อย่าฝืน",
+      "transliteration": "Ro noi na ya-fuen",
+      "category": "Patience",
+      "generated_at": "2026-12-04T17:11:16.525489"
     }
   ],
-  "last_updated": "2026-12-04T01:07:33.764651"
+  "last_updated": "2026-12-04T17:11:16.525491"
 }
