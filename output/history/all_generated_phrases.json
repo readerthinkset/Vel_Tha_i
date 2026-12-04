@@ -8518,7 +8518,28 @@
       "transliteration": "Ro noi na ya-fuen",
       "category": "Patience",
       "generated_at": "2026-12-04T17:11:16.525489"
+    },
+    {
+      "english": "I’ll speak when I’m ready, not rushed.",
+      "thai": "เราจะพูดเมื่อพร้อมนะ ไม่ต้องรีบ",
+      "transliteration": "Rao ja phuut muea phrom na mai tong ree b",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T23:19:09.333698"
+    },
+    {
+      "english": "I’ll learn one useful phrase today.",
+      "thai": "วันนี้จะจำประโยคที่ใช้ได้จริง",
+      "transliteration": "Wan nii ja jam pra yoot tee chai dai jing",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T23:19:09.333720"
+    },
+    {
+      "english": "I want to sound natural in Thai.",
+      "thai": "อยากพูดไทยให้มันดูเป็นธรรมชาติ",
+      "transliteration": "Yag phuut thai hai man du pen thammachat",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T23:19:09.333723"
     }
   ],
-  "last_updated": "2026-12-04T17:11:16.525491"
+  "last_updated": "2026-12-04T23:19:09.333726"
 }
