@@ -8476,7 +8476,28 @@
       "transliteration": "Khǎaw-thôot ná maa-saai เอง",
       "category": "Basic Phrases",
       "generated_at": "2026-12-03T19:18:56.121326"
+    },
+    {
+      "english": "Thank you for being here with me.",
+      "thai": "ขอบคุณนะ ที่อยู่กับเราตลอด",
+      "transliteration": "Khopkhun na thi yu kap rao talot",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T01:07:33.764633"
+    },
+    {
+      "english": "Thanks for the quick help, seriously.",
+      "thai": "ขอบคุณมากนะ ช่วยไวจริงๆ",
+      "transliteration": "Khopkhun mak na chuai wai ching ching",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T01:07:33.764648"
+    },
+    {
+      "english": "I really appreciate your effort.",
+      "thai": "ขอบคุณนะ เราซึ้งใจในความตั้งใจ",
+      "transliteration": "Khopkhun na rao seung jai nai khwam dtang jai",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T01:07:33.764649"
     }
   ],
-  "last_updated": "2026-12-03T19:18:56.121327"
+  "last_updated": "2026-12-04T01:07:33.764651"
 }
