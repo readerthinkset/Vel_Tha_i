@@ -8560,7 +8560,28 @@
       "transliteration": "Wai nâe, khâe tham thii-lae kâao",
       "category": "Strength",
       "generated_at": "2026-12-05T07:48:59.598033"
+    },
+    {
+      "english": "Please help me right now, I'm lost.",
+      "thai": "ช่วยด้วยนะ ตอนนี้ฉันหลงทาง",
+      "transliteration": "Chûay dûay ná, dtaawn níi chăn long thang",
+      "category": "Emergency",
+      "generated_at": "2026-12-05T17:19:26.706048"
+    },
+    {
+      "english": "I need help, can you call someone?",
+      "thai": "ช่วยหน่อยได้ไหม ช่วยโทรหาใครสักคน",
+      "transliteration": "Chûay nɔ̀i dâi mái, chûay thoo rɔ̌o hǎa khrai sàk khon",
+      "category": "Emergency",
+      "generated_at": "2026-12-05T17:19:26.706060"
+    },
+    {
+      "english": "Please call 191 for me, now.",
+      "thai": "ช่วยโทร 191 ให้หน่อย ตอนนี้",
+      "transliteration": "Chûay thoo 191 hâi nòi, dawn níi",
+      "category": "Emergency",
+      "generated_at": "2026-12-05T17:19:26.706062"
     }
   ],
-  "last_updated": "2026-12-05T07:48:59.598035"
+  "last_updated": "2026-12-05T17:19:26.706063"
 }
