@@ -8623,7 +8623,28 @@
       "transliteration": "Chûay duu hai nòi dai mai",
       "category": "Common Expressions",
       "generated_at": "2026-12-06T07:36:38.672845"
+    },
+    {
+      "english": "I’ll try, even if it’s messy.",
+      "thai": "เดี๋ยวลองนะ แม้มันยังไม่เป๊ะ",
+      "transliteration": "Diao long na maem man yang mai p eep",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:16:29.196702"
+    },
+    {
+      "english": "It’s okay, I’ll ask for help.",
+      "thai": "ไม่เป็นไร เดี๋ยวขอความช่วยเหลือ",
+      "transliteration": "Mai bpen rai diao kho kwaam chuay luea",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:16:29.196714"
+    },
+    {
+      "english": "I can start small and continue.",
+      "thai": "เริ่มแค่นี้ก่อน แล้วค่อยไปต่อ",
+      "transliteration": "Erm khae nii kon laew khoi pai dtoe",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T17:16:29.196716"
     }
   ],
-  "last_updated": "2026-12-06T07:36:38.672847"
+  "last_updated": "2026-12-06T17:16:29.196717"
 }
