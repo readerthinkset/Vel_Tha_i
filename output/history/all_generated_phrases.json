@@ -8644,7 +8644,28 @@
       "transliteration": "Erm khae nii kon laew khoi pai dtoe",
       "category": "Confidence",
       "generated_at": "2026-12-06T17:16:29.196716"
+    },
+    {
+      "english": "Hi there, how’s it going today?",
+      "thai": "สวัสดีจ้ะ วันนี้เป็นไงบ้าง",
+      "transliteration": "Sawatdi ja wan-ní pen yang baang",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T22:49:13.547541"
+    },
+    {
+      "english": "Morningนะ, วันนี้ตื่นเช้าหรือยัง?",
+      "thai": "อรุณสวัสดิ์นะ วันนี้ตื่นแล้วหรือยัง",
+      "transliteration": "A-run-sa-wat-dii na wan-ní tuuen laew rue yang",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T22:49:13.547554"
+    },
+    {
+      "english": "Good to see you again, really.",
+      "thai": "เจอกันอีกแล้ว ดีจัง",
+      "transliteration": "Joe-kan eek laew di jang",
+      "category": "Greetings",
+      "generated_at": "2026-12-06T22:49:13.547556"
     }
   ],
-  "last_updated": "2026-12-06T17:16:29.196717"
+  "last_updated": "2026-12-06T22:49:13.547561"
 }
