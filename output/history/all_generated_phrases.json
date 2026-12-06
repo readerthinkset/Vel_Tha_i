@@ -8602,7 +8602,28 @@
       "transliteration": "Waang meua-rai maa jor kan na",
       "category": "Friendship",
       "generated_at": "2026-12-05T22:44:25.268973"
+    },
+    {
+      "english": "No worries, I’ve got it.",
+      "thai": "ไม่เป็นไร เดี๋ยวฉันจัดการเอง",
+      "transliteration": "Mai bpen rai, diao chan jatkan eng",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T07:36:38.672830"
+    },
+    {
+      "english": "Come with me, please.",
+      "thai": "ตามมานะ เดี๋ยวพาไป",
+      "transliteration": "Taam maa na, diao pha pai",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T07:36:38.672843"
+    },
+    {
+      "english": "Can you help me check?",
+      "thai": "ช่วยดูให้หน่อยได้ไหม",
+      "transliteration": "Chûay duu hai nòi dai mai",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-06T07:36:38.672845"
     }
   ],
-  "last_updated": "2026-12-05T22:44:25.268975"
+  "last_updated": "2026-12-06T07:36:38.672847"
 }
