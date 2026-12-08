@@ -8749,7 +8749,28 @@
       "transliteration": "Sai-lai phon phon yang yeun hai man na",
       "category": "Balance",
       "generated_at": "2026-12-08T10:57:59.445804"
+    },
+    {
+      "english": "You feel like home to me.",
+      "thai": "เธอทำให้ฉันรู้สึกเหมือนอยู่บ้าน",
+      "transliteration": "เธอทำให้ฉันรู้สึกเหมือนอยู่บ้าน",
+      "category": "Love",
+      "generated_at": "2026-12-08T20:38:19.907191"
+    },
+    {
+      "english": "I can't wait to see you again.",
+      "thai": "ฉันรอเจอเธออีกไม่ไหวแล้วนะ",
+      "transliteration": "ฉันรอเจอเธออีกไม่ไหวแล้วนะ",
+      "category": "Love",
+      "generated_at": "2026-12-08T20:38:19.907207"
+    },
+    {
+      "english": "Stay, even when things get busy.",
+      "thai": "อยู่ด้วยกันนะ ต่อให้ยุ่งแค่ไหน",
+      "transliteration": "อยู่ด้วยกันนะ ต่อให้ยุ่งแค่ไหน",
+      "category": "Love",
+      "generated_at": "2026-12-08T20:38:19.907208"
     }
   ],
-  "last_updated": "2026-12-08T10:57:59.445806"
+  "last_updated": "2026-12-08T20:38:19.907209"
 }
