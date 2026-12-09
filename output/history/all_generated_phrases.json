@@ -8791,7 +8791,28 @@
       "transliteration": "Kho ik hok noi khrap",
       "category": "Numbers",
       "generated_at": "2026-12-09T01:53:50.103180"
+    },
+    {
+      "english": "There’s still a way forward.",
+      "thai": "ยังมีทางไปต่ออยู่นะ",
+      "transliteration": "Yang mee thaang bpai dtoe yuu na",
+      "category": "Hope",
+      "generated_at": "2026-12-09T11:26:36.566229"
+    },
+    {
+      "english": "Believe it can work out.",
+      "thai": "เชื่อสิ เดี๋ยวมันดีขึ้น",
+      "transliteration": "Cheua si diaw man dee kheun",
+      "category": "Hope",
+      "generated_at": "2026-12-09T11:26:36.566241"
+    },
+    {
+      "english": "Try, even if it feels scary.",
+      "thai": "ลองดูนะ ถึงมันกลัวก็เถอะ",
+      "transliteration": "Long du na thueng man glua gor thoe",
+      "category": "Hope",
+      "generated_at": "2026-12-09T11:26:36.566243"
     }
   ],
-  "last_updated": "2026-12-09T01:53:50.103182"
+  "last_updated": "2026-12-09T11:26:36.566245"
 }
