@@ -8770,7 +8770,28 @@
       "transliteration": "อยู่ด้วยกันนะ ต่อให้ยุ่งแค่ไหน",
       "category": "Love",
       "generated_at": "2026-12-08T20:38:19.907208"
+    },
+    {
+      "english": "I’ll take three, please.",
+      "thai": "เอาสามแก้วครับ",
+      "transliteration": "Ao sam kaeo khrap",
+      "category": "Numbers",
+      "generated_at": "2026-12-09T01:53:50.103164"
+    },
+    {
+      "english": "Can I get five of these?",
+      "thai": "ขอห้านี่ได้ไหมครับ",
+      "transliteration": "Kho ha ni dai mai khrap",
+      "category": "Numbers",
+      "generated_at": "2026-12-09T01:53:50.103179"
+    },
+    {
+      "english": "Give me six more, please.",
+      "thai": "ขออีกหกหน่อยครับ",
+      "transliteration": "Kho ik hok noi khrap",
+      "category": "Numbers",
+      "generated_at": "2026-12-09T01:53:50.103180"
     }
   ],
-  "last_updated": "2026-12-08T20:38:19.907209"
+  "last_updated": "2026-12-09T01:53:50.103182"
 }
