@@ -8833,7 +8833,28 @@
       "transliteration": "Phut bao bao kor-n, laew khoi khoi pai",
       "category": "Positive Life",
       "generated_at": "2026-12-09T23:32:08.992994"
+    },
+    {
+      "english": "My mom is so caring.",
+      "thai": "แม่ใจดีและคอยดูแลเสมอ",
+      "transliteration": "Mɛɛ jai dee láe khoi duu-lae sà-məər",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T06:18:22.798699"
+    },
+    {
+      "english": "My dad gives good advice.",
+      "thai": "พ่อพูดดีและช่วยคิดเสมอ",
+      "transliteration": "Phɔɔ phûut dee láe chûai khít sà-məər",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T06:18:22.798712"
+    },
+    {
+      "english": "My grandpa tells funny stories.",
+      "thai": "ปู่เล่าเรื่องขำๆ ให้ฟัง",
+      "transliteration": "Pûu lâo rʉ̂ang kham-kham hâi fang",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T06:18:22.798714"
     }
   ],
-  "last_updated": "2026-12-09T23:32:08.992996"
+  "last_updated": "2026-12-10T06:18:22.798716"
 }
