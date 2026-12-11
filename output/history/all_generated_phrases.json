@@ -8896,7 +8896,28 @@
       "transliteration": "Phǒr mii khǎaw ng thîi mâi mii glū-ten mái khráp",
       "category": "Restaurant",
       "generated_at": "2026-12-11T01:41:05.707848"
+    },
+    {
+      "english": "Take a slow breath, let go.",
+      "thai": "หายใจช้าๆ แล้วปล่อยวางนะ",
+      "transliteration": "Hay chai cha-cha laew ploy waang na",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T08:07:38.878299"
+    },
+    {
+      "english": "Relax your face, just for a moment.",
+      "thai": "คลายหน้าเบาๆ แป๊บหนึ่งนะ",
+      "transliteration": "Khlai naa bao-bao paep neung na",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T08:07:38.878315"
+    },
+    {
+      "english": "Keep your attention on your breathing.",
+      "thai": "ให้โฟกัสอยู่กับการหายใจนะ",
+      "transliteration": "Hai fokus yu gap kan hay chai na",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T08:07:38.878318"
     }
   ],
-  "last_updated": "2026-12-11T01:41:05.707850"
+  "last_updated": "2026-12-11T08:07:38.878320"
 }
