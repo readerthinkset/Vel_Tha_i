@@ -8875,7 +8875,28 @@
       "transliteration": "Tham dee lek lek tuk wan ko por",
       "category": "Wisdom",
       "generated_at": "2026-12-10T14:31:10.136020"
+    },
+    {
+      "english": "Could I try a small portion first?",
+      "thai": "ขอลองชิมแบบนิดเดียวได้ไหมครับ",
+      "transliteration": "Kǎw lɔɔng chim bàep nit diao dâi mái khráp",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T01:41:05.707834"
+    },
+    {
+      "english": "Is there a lunch special today?",
+      "thai": "วันนี้มีเซ็ตข้าวกลางวันไหมครับ",
+      "transliteration": "Wan-níi mii set kâao glang-wan mái khráp",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T01:41:05.707846"
+    },
+    {
+      "english": "Do you have gluten-free choices?",
+      "thai": "พอมีของที่ไม่มีกลูเตนไหมครับ",
+      "transliteration": "Phǒr mii khǎaw ng thîi mâi mii glū-ten mái khráp",
+      "category": "Restaurant",
+      "generated_at": "2026-12-11T01:41:05.707848"
     }
   ],
-  "last_updated": "2026-12-10T14:31:10.136023"
+  "last_updated": "2026-12-11T01:41:05.707850"
 }
