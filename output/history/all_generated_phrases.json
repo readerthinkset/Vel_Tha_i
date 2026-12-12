@@ -8959,7 +8959,28 @@
       "transliteration": "Diao chuay tham hai noi dai mai",
       "category": "Kindness",
       "generated_at": "2026-12-12T01:39:12.993469"
+    },
+    {
+      "english": "Keep going, you’re doing fine.",
+      "thai": "ไปต่อนะ, ทำได้ดีมากเลย",
+      "transliteration": "Pai to na, tham dai maak loei",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:05.843645"
+    },
+    {
+      "english": "You’ll get there, just don’t rush.",
+      "thai": "เดี๋ยวก็ถึงนะ, อย่ารีบเกิน",
+      "transliteration": "Diaw ko tueng na, ya reep gern",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:05.843661"
+    },
+    {
+      "english": "Believe it, today counts a lot.",
+      "thai": "เชื่อสิ, วันนี้สำคัญมาก",
+      "transliteration": "Chuea si, wan-ni samkan maak",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:05.843663"
     }
   ],
-  "last_updated": "2026-12-12T01:39:12.993471"
+  "last_updated": "2026-12-12T08:16:05.843665"
 }
