@@ -8980,7 +8980,28 @@
       "transliteration": "Chuea si, wan-ni samkan maak",
       "category": "Success",
       "generated_at": "2026-12-12T08:16:05.843663"
+    },
+    {
+      "english": "Could you tell me the time, please?",
+      "thai": "ขอเวลาหน่อยได้ไหม",
+      "transliteration": "Kho wela noi dai mai",
+      "category": "Time",
+      "generated_at": "2026-12-12T14:51:02.891565"
+    },
+    {
+      "english": "I’m running late, what time is it?",
+      "thai": "ฉันมาสายแล้ว ตอนนี้กี่โมงแล้วนะ",
+      "transliteration": "Chan ma sai laeo ton ni kee mong laeo na",
+      "category": "Time",
+      "generated_at": "2026-12-12T14:51:02.891579"
+    },
+    {
+      "english": "Is it morning or afternoon now?",
+      "thai": "ตอนนี้เช้าหรือบ่ายแล้ว",
+      "transliteration": "Ton ni chao rue bai laeo",
+      "category": "Time",
+      "generated_at": "2026-12-12T14:51:02.891580"
     }
   ],
-  "last_updated": "2026-12-12T08:16:05.843665"
+  "last_updated": "2026-12-12T14:51:02.891582"
 }
