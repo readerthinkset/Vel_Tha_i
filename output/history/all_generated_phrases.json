@@ -9001,7 +9001,28 @@
       "transliteration": "Ton ni chao rue bai laeo",
       "category": "Time",
       "generated_at": "2026-12-12T14:51:02.891580"
+    },
+    {
+      "english": "You’re getting better, even if slowly.",
+      "thai": "เธอดีขึ้นแล้วนะ ถึงจะช้า",
+      "transliteration": "Thoe di kheun laeo na thung ja cha",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T00:16:13.430260"
+    },
+    {
+      "english": "Say it once more, no pressure.",
+      "thai": "พูดอีกทีนะ ไม่ต้องเกร็ง",
+      "transliteration": "Phut ik thi na mai tong kering",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T00:16:13.430276"
+    },
+    {
+      "english": "Make small tries, and keep moving.",
+      "thai": "ลองนิดๆ แล้วไปต่อ",
+      "transliteration": "Long nit nit laeo pai tor",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T00:16:13.430278"
     }
   ],
-  "last_updated": "2026-12-12T14:51:02.891582"
+  "last_updated": "2026-12-13T00:16:13.430280"
 }
