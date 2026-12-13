@@ -9043,7 +9043,28 @@
       "transliteration": "Yùu dtong níi mâi dtông wing dtaam gan-won",
       "category": "Inner Peace",
       "generated_at": "2026-12-13T06:29:24.822819"
+    },
+    {
+      "english": "Which sizes do you have?",
+      "thai": "มีไซส์อะไรบ้างคะ",
+      "transliteration": "Mii sai-baa a-rai baang khrá",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T13:31:18.380103"
+    },
+    {
+      "english": "Can I try this with my outfit?",
+      "thai": "ลองใส่กับชุดของหนูได้ไหมคะ",
+      "transliteration": "Long-sai gàp chud khǎawng nǔu dai mái khrá",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T13:31:18.380114"
+    },
+    {
+      "english": "Do you have it in medium?",
+      "thai": "มีไซส์กลางไหมคะ",
+      "transliteration": "Mii sai glang mái khrá",
+      "category": "Shopping",
+      "generated_at": "2026-12-13T13:31:18.380116"
     }
   ],
-  "last_updated": "2026-12-13T06:29:24.822821"
+  "last_updated": "2026-12-13T13:31:18.380118"
 }
