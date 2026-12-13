@@ -9064,7 +9064,28 @@
       "transliteration": "Mii sai glang mái khrá",
       "category": "Shopping",
       "generated_at": "2026-12-13T13:31:18.380116"
+    },
+    {
+      "english": "Thanks again, I really needed that.",
+      "thai": "ขอบคุณอีกครั้งนะ เราต้องการมากเลย",
+      "transliteration": "Khop khun ik khrang na rao tông gaan mak loey",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T23:54:58.054493"
+    },
+    {
+      "english": "I appreciate it, you made my day.",
+      "thai": "ขอบคุณนะ ช่วยให้วันนี้ดีขึ้นมาก",
+      "transliteration": "Khop khun na chûay hai wan-níi di kheun mak",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T23:54:58.054523"
+    },
+    {
+      "english": "Thanks for checking on me, really.",
+      "thai": "ขอบคุณที่ทักมาดูแลกันนะ จริงๆ",
+      "transliteration": "Khop khun thî thák maa dûu-lae gan na jing-jing",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T23:54:58.054525"
     }
   ],
-  "last_updated": "2026-12-13T13:31:18.380118"
+  "last_updated": "2026-12-13T23:54:58.054527"
 }
