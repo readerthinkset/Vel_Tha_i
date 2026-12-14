@@ -9106,7 +9106,28 @@
       "transliteration": "Mii rán sim glai glai mái khráp",
       "category": "Basic Phrases",
       "generated_at": "2026-12-14T06:30:17.744926"
+    },
+    {
+      "english": "I’ll learn Thai from real conversations.",
+      "thai": "ฉันจะฝึกภาษาไทยจากการคุยจริงๆ",
+      "transliteration": "Chan ja fʉk phasa thai chak kan khoi jing jing",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T14:10:12.121717"
+    },
+    {
+      "english": "I’ll practice every day, even briefly.",
+      "thai": "ฉันจะฝึกทุกวัน แม้แค่แป๊บเดียว",
+      "transliteration": "Chan ja fʉk thuk wan mae khae jaep diao",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T14:10:12.121729"
+    },
+    {
+      "english": "I’ll ask when I don’t understand.",
+      "thai": "ถ้าไม่เข้าใจ ฉันจะถามนะ",
+      "transliteration": "Tha mai khao jai chan ja tham na",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T14:10:12.121730"
     }
   ],
-  "last_updated": "2026-12-14T06:30:17.744928"
+  "last_updated": "2026-12-14T14:10:12.121732"
 }
