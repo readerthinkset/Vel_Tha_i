@@ -9085,7 +9085,28 @@
       "transliteration": "Khop khun thî thák maa dûu-lae gan na jing-jing",
       "category": "Gratitude",
       "generated_at": "2026-12-13T23:54:58.054525"
+    },
+    {
+      "english": "What does this mean in Thai?",
+      "thai": "อันนี้แปลว่าอะไรครับ?",
+      "transliteration": "An-ni plɛa wa arai khráp?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-14T06:30:17.744912"
+    },
+    {
+      "english": "I’m looking for a pharmacy nearby.",
+      "thai": "ขอหาซื้อยาร้านใกล้ๆ หน่อยค่ะ",
+      "transliteration": "Kho hăa súoe ya ran glai glai nòi khâ",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-14T06:30:17.744924"
+    },
+    {
+      "english": "Is there a SIM card shop around?",
+      "thai": "มีร้านซิมใกล้ๆ ไหมครับ",
+      "transliteration": "Mii rán sim glai glai mái khráp",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-14T06:30:17.744926"
     }
   ],
-  "last_updated": "2026-12-13T23:54:58.054527"
+  "last_updated": "2026-12-14T06:30:17.744928"
 }
