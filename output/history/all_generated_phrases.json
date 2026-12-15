@@ -9169,7 +9169,28 @@
       "transliteration": "Pai talat nan yang ngai di khrap",
       "category": "Travel",
       "generated_at": "2026-12-15T12:44:54.264746"
+    },
+    {
+      "english": "Help me, I need a doctor now.",
+      "thai": "ช่วยหน่อย ฉันต้องการหมอเดี๋ยวนี้",
+      "transliteration": "Chûay nɔ̀i, chăn tǒngkaan mɔ̌ɔ dìao-níi",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T19:37:17.440898"
+    },
+    {
+      "english": "I’m hurt, please call for help.",
+      "thai": "เจ็บนะ ช่วยโทรหาคนช่วยหน่อย",
+      "transliteration": "Jèb ná, chûay tʰōr hǎa khon chûay nòi",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T19:37:17.440910"
+    },
+    {
+      "english": "Someone call 191 for emergency help.",
+      "thai": "ช่วยโทร 191 ที ขอความช่วยเหลือหน่อย",
+      "transliteration": "Chûay tʰōr 191 thii, khɔ̌ɔ khwaam chûay lʉ̌a nɔ̀i",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T19:37:17.440912"
     }
   ],
-  "last_updated": "2026-12-15T12:44:54.264747"
+  "last_updated": "2026-12-15T19:37:17.440914"
 }
