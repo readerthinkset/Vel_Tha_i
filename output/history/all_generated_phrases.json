@@ -9148,7 +9148,28 @@
       "transliteration": "Rɔ̌ɔ-sàk-nói dèeow phǒm pai na",
       "category": "Patience",
       "generated_at": "2026-12-15T05:20:56.968870"
+    },
+    {
+      "english": "Which platform does this train leave from?",
+      "thai": "รถไฟขบวนนี้ออกจากชานชาลาไหนครับ",
+      "transliteration": "Rot fai khabuan ni ok chak chaan chala nai khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:44:54.264732"
+    },
+    {
+      "english": "I want to get a taxi, please.",
+      "thai": "ผมขอเรียกแท็กซี่หน่อยได้ไหมครับ",
+      "transliteration": "Phom kho riak taek si noy dai mai khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:44:54.264744"
+    },
+    {
+      "english": "How do I get to that market?",
+      "thai": "ไปตลาดนั้นยังไงดีครับ",
+      "transliteration": "Pai talat nan yang ngai di khrap",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:44:54.264746"
     }
   ],
-  "last_updated": "2026-12-15T05:20:56.968872"
+  "last_updated": "2026-12-15T12:44:54.264747"
 }
