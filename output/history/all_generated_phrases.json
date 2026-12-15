@@ -9127,7 +9127,28 @@
       "transliteration": "Tha mai khao jai chan ja tham na",
       "category": "Purpose",
       "generated_at": "2026-12-14T14:10:12.121730"
+    },
+    {
+      "english": "Slowly, it will click.",
+      "thai": "ค่อยๆ เดี๋ยวมันก็ติดลื่น",
+      "transliteration": "Khôi-yôi dèeow man kòtit-lêu",
+      "category": "Patience",
+      "generated_at": "2026-12-15T05:20:56.968856"
+    },
+    {
+      "english": "Hold on, we’re almost there.",
+      "thai": "ใจเย็นๆ อีกนิดเดียวเอง",
+      "transliteration": "Jai-yen yen ìik-nít-diao-eeng",
+      "category": "Patience",
+      "generated_at": "2026-12-15T05:20:56.968868"
+    },
+    {
+      "english": "Wait, I’m coming right now.",
+      "thai": "รอสักหน่อย เดี๋ยวผมไปนะ",
+      "transliteration": "Rɔ̌ɔ-sàk-nói dèeow phǒm pai na",
+      "category": "Patience",
+      "generated_at": "2026-12-15T05:20:56.968870"
     }
   ],
-  "last_updated": "2026-12-14T14:10:12.121732"
+  "last_updated": "2026-12-15T05:20:56.968872"
 }
