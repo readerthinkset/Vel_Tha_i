@@ -9274,7 +9274,28 @@
       "transliteration": "Thuk yang bao sabai kwae muea wan",
       "category": "Happiness",
       "generated_at": "2026-12-16T19:00:29.959889"
+    },
+    {
+      "english": "I’m so relieved, I can breathe.",
+      "thai": "โล่งใจจังเลย หายใจได้เต็มปอด",
+      "transliteration": "Loeng jai jang loei hai jai dai tem pot",
+      "category": "Joy",
+      "generated_at": "2026-12-16T23:07:14.487056"
+    },
+    {
+      "english": "My heart feels warm, right now.",
+      "thai": "หัวใจอุ่นๆ ขึ้นมาเลยตอนนี้",
+      "transliteration": "Hua jai un un kheun maa loei ton ni",
+      "category": "Joy",
+      "generated_at": "2026-12-16T23:07:14.487068"
+    },
+    {
+      "english": "Everything feels easy, no pressure.",
+      "thai": "ทุกอย่างมันง่าย สบายใจมาก",
+      "transliteration": "Thuk yang man ngai sa bai jai maak",
+      "category": "Joy",
+      "generated_at": "2026-12-16T23:07:14.487070"
     }
   ],
-  "last_updated": "2026-12-16T19:00:29.959891"
+  "last_updated": "2026-12-16T23:07:14.487072"
 }
