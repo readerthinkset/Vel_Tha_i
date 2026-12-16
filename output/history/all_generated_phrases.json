@@ -9253,7 +9253,28 @@
       "transliteration": "Ao an ni loei kha",
       "category": "Common Expressions",
       "generated_at": "2026-12-16T11:45:57.804874"
+    },
+    {
+      "english": "I’m okay, and that feels great.",
+      "thai": "วันนี้ฉันโอเค, แล้วมันดีมาก",
+      "transliteration": "Wan ni chan oke, laew man di mak",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T19:00:29.959870"
+    },
+    {
+      "english": "I’m smiling, even when things move fast.",
+      "thai": "ฉันยิ้มได้, ถึงแม้จะรีบแค่ไหน",
+      "transliteration": "Chan yim dai, tueng mai ja reep khae nai",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T19:00:29.959887"
+    },
+    {
+      "english": "Everything feels lighter than yesterday.",
+      "thai": "ทุกอย่างเบาสบายกว่าเมื่อวาน",
+      "transliteration": "Thuk yang bao sabai kwae muea wan",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T19:00:29.959889"
     }
   ],
-  "last_updated": "2026-12-16T11:45:57.804875"
+  "last_updated": "2026-12-16T19:00:29.959891"
 }
