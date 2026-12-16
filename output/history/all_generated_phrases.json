@@ -9190,7 +9190,28 @@
       "transliteration": "Chûay tʰōr 191 thii, khɔ̌ɔ khwaam chûay lʉ̌a nɔ̀i",
       "category": "Emergency",
       "generated_at": "2026-12-15T19:37:17.440912"
+    },
+    {
+      "english": "I’ve got this, I’ll say it.",
+      "thai": "ไหวแน่ ฉันจะพูดเลย",
+      "transliteration": "Wai nae, chan ja phuut loei",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T03:48:59.460043"
+    },
+    {
+      "english": "It’s okay, I’ll find the words.",
+      "thai": "ไม่เป็นไร เดี๋ยวก็หาคำได้",
+      "transliteration": "Mai bpen rai, diao gap ha kham dai",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T03:48:59.460058"
+    },
+    {
+      "english": "I’m not afraid to mess up.",
+      "thai": "ไม่ต้องกลัว ทำพลาดได้",
+      "transliteration": "Mai tong klua, tham phlat dai",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T03:48:59.460060"
     }
   ],
-  "last_updated": "2026-12-15T19:37:17.440914"
+  "last_updated": "2026-12-16T03:48:59.460062"
 }
