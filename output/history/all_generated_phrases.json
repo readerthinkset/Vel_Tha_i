@@ -9295,7 +9295,28 @@
       "transliteration": "Thuk yang man ngai sa bai jai maak",
       "category": "Joy",
       "generated_at": "2026-12-16T23:07:14.487070"
+    },
+    {
+      "english": "It’s okay, you can do it.",
+      "thai": "ไม่เป็นไรนะ ทำได้อยู่แล้ว",
+      "transliteration": "Mai bpen rai na tham dai yu laeo",
+      "category": "Courage",
+      "generated_at": "2026-12-17T05:54:52.982281"
+    },
+    {
+      "english": "Just start, even if you feel scared.",
+      "thai": "เริ่มเลยนะ แม้จะกลัวอยู่",
+      "transliteration": "Roem loei na mae ja glua yu",
+      "category": "Courage",
+      "generated_at": "2026-12-17T05:54:52.982293"
+    },
+    {
+      "english": "You don’t have to be fearless.",
+      "thai": "ไม่ต้องไม่กลัวก็ได้",
+      "transliteration": "Mai dtong mai glua ko dai",
+      "category": "Courage",
+      "generated_at": "2026-12-17T05:54:52.982295"
     }
   ],
-  "last_updated": "2026-12-16T23:07:14.487072"
+  "last_updated": "2026-12-17T05:54:52.982297"
 }
