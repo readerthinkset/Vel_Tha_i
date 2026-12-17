@@ -9337,7 +9337,28 @@
       "transliteration": "Yʉʉn hâi thâo long, lɛ́o phàawn gaai",
       "category": "Balance",
       "generated_at": "2026-12-17T15:12:33.086257"
+    },
+    {
+      "english": "Thanks for being there for me.",
+      "thai": "ขอบคุณที่อยู่ข้างๆ กันนะ",
+      "transliteration": "Khop khun thi yu khang khang kan na",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T21:00:06.331272"
+    },
+    {
+      "english": "Let’s stay in touch, okay?",
+      "thai": "ไว้คุยกันเรื่อยๆ นะ",
+      "transliteration": "Wai khui kan roei roei na",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T21:00:06.331285"
+    },
+    {
+      "english": "I’m happy we’re friends.",
+      "thai": "ดีใจจังที่เราเป็นเพื่อนกัน",
+      "transliteration": "Di chai jang thi rao pen phuean kan",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T21:00:06.331286"
     }
   ],
-  "last_updated": "2026-12-17T15:12:33.086259"
+  "last_updated": "2026-12-17T21:00:06.331287"
 }
