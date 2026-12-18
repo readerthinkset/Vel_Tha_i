@@ -9379,7 +9379,28 @@
       "transliteration": "Chai khwam jep, mai chai khwam tuen klua",
       "category": "Strength",
       "generated_at": "2026-12-18T05:26:27.337559"
+    },
+    {
+      "english": "It’s okay, we’ll figure it out.",
+      "thai": "ไม่เป็นไรนะ เดี๋ยวเราค่อยคิด",
+      "transliteration": "Mai bpen rai na, diao rao khoi khit",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T15:08:00.760271"
+    },
+    {
+      "english": "Let it go, then carry on.",
+      "thai": "ปล่อยผ่านไป แล้วค่อยไปต่อ",
+      "transliteration": "Ploi phan pai, laeo khoi pai dto",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T15:08:00.760289"
+    },
+    {
+      "english": "Give your best, not your stress.",
+      "thai": "ทำให้เต็มที่นะ ไม่ต้องกังวลมาก",
+      "transliteration": "Tham hai tem thi na, mai tong kang-won mak",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T15:08:00.760291"
     }
   ],
-  "last_updated": "2026-12-18T05:26:27.337561"
+  "last_updated": "2026-12-18T15:08:00.760293"
 }
