@@ -9463,7 +9463,28 @@
       "transliteration": "Hé, ma-túeng laeo ná",
       "category": "Greetings",
       "generated_at": "2026-12-19T14:20:16.792661"
+    },
+    {
+      "english": "Even if it’s messy, don’t stop.",
+      "thai": "มันเละแค่ไหนก็อย่าหยุดนะ",
+      "transliteration": "Man le t yae nai ko ya hop na",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T19:52:31.929130"
+    },
+    {
+      "english": "Slow is fine, just keep going.",
+      "thai": "ช้าก็ได้ แค่เดินต่อ",
+      "transliteration": "Cha ko dai khae doen tor",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T19:52:31.929143"
+    },
+    {
+      "english": "When it hurts, keep working anyway.",
+      "thai": "เจ็บก็ยังต้องทำต่อไป",
+      "transliteration": "Jeb ko yang tong tham tor pai",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T19:52:31.929145"
     }
   ],
-  "last_updated": "2026-12-19T14:20:16.792663"
+  "last_updated": "2026-12-19T19:52:31.929147"
 }
