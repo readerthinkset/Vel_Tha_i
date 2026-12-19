@@ -9442,7 +9442,28 @@
       "transliteration": "Mâi dâi tit yùu h-ròk, khâe nêuai",
       "category": "Hope",
       "generated_at": "2026-12-19T05:15:18.477112"
+    },
+    {
+      "english": "Hi! How’s it going with you?",
+      "thai": "สวัสดี! เป็นไงบ้าง?",
+      "transliteration": "Sawat-dii! Bpen ngai-bang?",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T14:20:16.792648"
+    },
+    {
+      "english": "Hello! What are you up to today?",
+      "thai": "สวัสดี! วันนี้ทำอะไรอยู่เหรอ?",
+      "transliteration": "Sawat-dii! Wan-ní tham arai yùe-ró?",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T14:20:16.792659"
+    },
+    {
+      "english": "Hey, you made it!",
+      "thai": "เฮ้ มาถึงแล้วนะ",
+      "transliteration": "Hé, ma-túeng laeo ná",
+      "category": "Greetings",
+      "generated_at": "2026-12-19T14:20:16.792661"
     }
   ],
-  "last_updated": "2026-12-19T05:15:18.477114"
+  "last_updated": "2026-12-19T14:20:16.792663"
 }
