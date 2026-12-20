@@ -9526,7 +9526,28 @@
       "transliteration": "Roerm thi la noi, laeo pai tor",
       "category": "Creativity",
       "generated_at": "2026-12-20T14:40:53.541618"
+    },
+    {
+      "english": "Can I have one water, please?",
+      "thai": "ขอน้ำหนึ่งแก้วได้ไหมคะ",
+      "transliteration": "Khor nam nueng kae-w dai mai kha",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:09:00.903577"
+    },
+    {
+      "english": "Just give me two tickets, please.",
+      "thai": "ขอแค่ตั๋วสองใบได้ไหม",
+      "transliteration": "Khor khae tu-wa song bai dai mai",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:09:00.903590"
+    },
+    {
+      "english": "I’ll take three bottles, thanks.",
+      "thai": "เอาขวดสามขวดนะ ขอบคุณ",
+      "transliteration": "Ao khuat saam khuat na khop-khun",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:09:00.903592"
     }
   ],
-  "last_updated": "2026-12-20T14:40:53.541619"
+  "last_updated": "2026-12-20T20:09:00.903594"
 }
