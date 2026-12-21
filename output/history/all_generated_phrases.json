@@ -9589,7 +9589,28 @@
       "transliteration": "Khɔ̀i khɔ̀i tham kɔ̂i dai yàa rɔ́ɔn jai",
       "category": "Kindness",
       "generated_at": "2026-12-21T17:59:52.926145"
+    },
+    {
+      "english": "My uncle is coming to dinner.",
+      "thai": "ลุงผมจะมาทานข้าวเย็นนะ",
+      "transliteration": "Lung phom ja ma than khao yen na",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T23:05:09.412235"
+    },
+    {
+      "english": "My aunt always helps with chores.",
+      "thai": "ป้าผมช่วยงานบ้านทุกวันเลย",
+      "transliteration": "Pa phom chuai ngan baan thuk wan loei",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T23:05:09.412249"
+    },
+    {
+      "english": "My grandpa watches TV in the evening.",
+      "thai": "ปู่ดูทีวีช่วงเย็นทุกวัน",
+      "transliteration": "Pu du thii-wii chûang yen thuk wan",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T23:05:09.412251"
     }
   ],
-  "last_updated": "2026-12-21T17:59:52.926147"
+  "last_updated": "2026-12-21T23:05:09.412253"
 }
