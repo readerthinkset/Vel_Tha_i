@@ -9568,7 +9568,28 @@
       "transliteration": "Phor hen thoe chan ko yim thuk thi",
       "category": "Love",
       "generated_at": "2026-12-21T05:43:37.906858"
+    },
+    {
+      "english": "I’m glad you’re here, really.",
+      "thai": "เราดีใจที่คุณอยู่ด้วยนะ",
+      "transliteration": "Rao dii jai thi khun yoo duai na",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T17:59:52.926132"
+    },
+    {
+      "english": "Have a good day, okay?",
+      "thai": "ขอให้วันนี้ดีนะ",
+      "transliteration": "Kho hai wan-ni dii na",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T17:59:52.926143"
+    },
+    {
+      "english": "Take it easy, don’t rush.",
+      "thai": "ค่อยๆ ทำก็ได้ อย่าร้อนใจ",
+      "transliteration": "Khɔ̀i khɔ̀i tham kɔ̂i dai yàa rɔ́ɔn jai",
+      "category": "Kindness",
+      "generated_at": "2026-12-21T17:59:52.926145"
     }
   ],
-  "last_updated": "2026-12-21T05:43:37.906860"
+  "last_updated": "2026-12-21T17:59:52.926147"
 }
