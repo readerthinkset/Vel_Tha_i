@@ -9610,7 +9610,28 @@
       "transliteration": "Pu du thii-wii chûang yen thuk wan",
       "category": "Family Terms",
       "generated_at": "2026-12-21T23:05:09.412251"
+    },
+    {
+      "english": "What’s good here, today?",
+      "thai": "วันนี้มีเมนูไหนอร่อยบ้างคะ",
+      "transliteration": "Wan-ni mee me-nuu nai a-roi bang kha",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T06:46:07.354882"
+    },
+    {
+      "english": "I want something not too hot.",
+      "thai": "ขอแบบไม่เผ็ดมากนะคะ",
+      "transliteration": "Kho baep mai phet mak na kha",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T06:46:07.354895"
+    },
+    {
+      "english": "Can I get water, please?",
+      "thai": "ขอน้ำเปล่าหน่อยได้ไหมคะ",
+      "transliteration": "Kho naam plao noi dai mai kha",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T06:46:07.354896"
     }
   ],
-  "last_updated": "2026-12-21T23:05:09.412253"
+  "last_updated": "2026-12-22T06:46:07.354898"
 }
