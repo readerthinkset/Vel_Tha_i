@@ -9631,7 +9631,28 @@
       "transliteration": "Kho naam plao noi dai mai kha",
       "category": "Restaurant",
       "generated_at": "2026-12-22T06:46:07.354896"
+    },
+    {
+      "english": "I think it’s around seven.",
+      "thai": "เราว่าน่าจะประมาณเจ็ดโมงแล้ว",
+      "transliteration": "Rao waan naa ja praman jed mong laeo",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:58:27.255656"
+    },
+    {
+      "english": "Is it still before nine?",
+      "thai": "ยังไม่ถึงเก้าโมงใช่ไหม",
+      "transliteration": "Yang mai thueng gao mong chai mai",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:58:27.255666"
+    },
+    {
+      "english": "Wait a minute, okay?",
+      "thai": "รอสักครู่นะ",
+      "transliteration": "Rot sak kru nai",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:58:27.255668"
     }
   ],
-  "last_updated": "2026-12-22T06:46:07.354898"
+  "last_updated": "2026-12-22T15:58:27.255670"
 }
