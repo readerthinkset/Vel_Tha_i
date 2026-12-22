@@ -9652,7 +9652,28 @@
       "transliteration": "Rot sak kru nai",
       "category": "Time",
       "generated_at": "2026-12-22T15:58:27.255668"
+    },
+    {
+      "english": "Soften your grip and relax.",
+      "thai": "คลายมือหน่อย แล้วผ่อนลง",
+      "transliteration": "Khlaai mʉʉ noy, lɛ́o phàawn long",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-22T21:31:43.154742"
+    },
+    {
+      "english": "Feel your back, and ease it.",
+      "thai": "รู้สึกหลัง แล้วค่อยๆผ่อน",
+      "transliteration": "Rúusʉ̀uk lǎng, lɛ́o khɔ̀i khɔ̀i phàawn",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-22T21:31:43.154755"
+    },
+    {
+      "english": "Let your eyes rest for a moment.",
+      "thai": "หลับตาช้าๆพักหนึ่งนะ",
+      "transliteration": "Làp dtaa chá chá phák nʉ̀ng na",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-22T21:31:43.154756"
     }
   ],
-  "last_updated": "2026-12-22T15:58:27.255670"
+  "last_updated": "2026-12-22T21:31:43.154758"
 }
