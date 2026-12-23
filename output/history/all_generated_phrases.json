@@ -9694,7 +9694,28 @@
       "transliteration": "Kho wela sak paep dai mai",
       "category": "Patience",
       "generated_at": "2026-12-23T06:02:57.152934"
+    },
+    {
+      "english": "What’s your name?",
+      "thai": "คุณชื่ออะไรครับ",
+      "transliteration": "Khun chue ara khráp",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T15:52:48.631878"
+    },
+    {
+      "english": "Nice to meet you.",
+      "thai": "ยินดีที่ได้รู้จักนะ",
+      "transliteration": "Yin dee thîi dai rúu jàk ná",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T15:52:48.631893"
+    },
+    {
+      "english": "I’m looking for a bank.",
+      "thai": "ผมหาแถวธนาคารอยู่ครับ",
+      "transliteration": "Phǒm hǎa thâeo thanáakhaan yùu khráp",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T15:52:48.631894"
     }
   ],
-  "last_updated": "2026-12-23T06:02:57.152936"
+  "last_updated": "2026-12-23T15:52:48.631897"
 }
