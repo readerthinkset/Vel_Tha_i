@@ -9673,7 +9673,28 @@
       "transliteration": "Làp dtaa chá chá phák nʉ̀ng na",
       "category": "Mindfulness",
       "generated_at": "2026-12-22T21:31:43.154756"
+    },
+    {
+      "english": "Slow down, let it sink in.",
+      "thai": "ช้าลงนิดนะ เดี๋ยวมันซึมเอง",
+      "transliteration": "Cha long nit na diao man soem eng",
+      "category": "Patience",
+      "generated_at": "2026-12-23T06:02:57.152922"
+    },
+    {
+      "english": "Try again later, when you're ready.",
+      "thai": "ลองใหม่ทีหลัง ตอนพร้อมแล้วค่อย",
+      "transliteration": "Long mai thi lang ton phrom laeo khoi",
+      "category": "Patience",
+      "generated_at": "2026-12-23T06:02:57.152932"
+    },
+    {
+      "english": "Give it a moment, okay?",
+      "thai": "ขอเวลาสักแป๊บได้ไหม",
+      "transliteration": "Kho wela sak paep dai mai",
+      "category": "Patience",
+      "generated_at": "2026-12-23T06:02:57.152934"
     }
   ],
-  "last_updated": "2026-12-22T21:31:43.154758"
+  "last_updated": "2026-12-23T06:02:57.152936"
 }
