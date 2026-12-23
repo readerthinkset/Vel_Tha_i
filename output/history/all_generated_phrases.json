@@ -9715,7 +9715,28 @@
       "transliteration": "Phǒm hǎa thâeo thanáakhaan yùu khráp",
       "category": "Basic Phrases",
       "generated_at": "2026-12-23T15:52:48.631894"
+    },
+    {
+      "english": "Is there a cheaper option?",
+      "thai": "มีแบบที่ถูกกว่านี้ไหมคะ",
+      "transliteration": "Mi baep thi thuk kwa nii mai kha",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:23:23.496588"
+    },
+    {
+      "english": "Can I get a receipt, please?",
+      "thai": "ขอใบเสร็จได้ไหมคะ",
+      "transliteration": "Kho bai set dai mai kha",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:23:23.496603"
+    },
+    {
+      "english": "Does this come with a warranty?",
+      "thai": "อันนี้มีประกันไหมคะ",
+      "transliteration": "An nii mi prakan mai kha",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:23:23.496605"
     }
   ],
-  "last_updated": "2026-12-23T15:52:48.631897"
+  "last_updated": "2026-12-23T21:23:23.496607"
 }
