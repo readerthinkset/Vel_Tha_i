@@ -9757,7 +9757,28 @@
       "transliteration": "Mai pen rai na, roerm lek lek wan-nee",
       "category": "Purpose",
       "generated_at": "2026-12-24T06:08:09.286545"
+    },
+    {
+      "english": "You’ve got this, just keep moving.",
+      "thai": "ทำได้อยู่แล้วนะ, เดี๋ยวก็ไปถึง",
+      "transliteration": "Tham dai yu laeo na, dīao kài pai thueng",
+      "category": "Success",
+      "generated_at": "2026-12-24T15:46:58.392053"
+    },
+    {
+      "english": "Take it easy, focus on your next step.",
+      "thai": "ใจเย็นๆ นะ, ทำก้าวต่อไปให้ได้ก่อน",
+      "transliteration": "Jai yen yen na, tham kâo tòr pai hai dâi gàe kon",
+      "category": "Success",
+      "generated_at": "2026-12-24T15:46:58.392064"
+    },
+    {
+      "english": "Small wins add up, you’ll feel it.",
+      "thai": "ความสำเร็จเล็กๆ มันรวมกันนะ, เดี๋ยวก็รู้สึก",
+      "transliteration": "Khwaam samret lek lek man ruam gan na, dīao kâ rûusừek",
+      "category": "Success",
+      "generated_at": "2026-12-24T15:46:58.392066"
     }
   ],
-  "last_updated": "2026-12-24T06:08:09.286548"
+  "last_updated": "2026-12-24T15:46:58.392068"
 }
