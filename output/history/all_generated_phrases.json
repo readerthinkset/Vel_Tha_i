@@ -9736,7 +9736,28 @@
       "transliteration": "An nii mi prakan mai kha",
       "category": "Shopping",
       "generated_at": "2026-12-23T21:23:23.496605"
+    },
+    {
+      "english": "Say thank you, be polite every time.",
+      "thai": "พูดขอบคุณนะ,สุภาพไว้ก่อนนะ",
+      "transliteration": "Phuut khop-khun na, su-phap wai gon na",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T06:08:09.286527"
+    },
+    {
+      "english": "Before you answer, think for a second.",
+      "thai": "ก่อนตอบนะ,คิดแป๊บหนึ่งก่อน",
+      "transliteration": "Gon dtaw na, khit paep nueng gon",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T06:08:09.286543"
+    },
+    {
+      "english": "It’s okay to start small, today.",
+      "thai": "ไม่เป็นไรนะ,เริ่มเล็กๆ วันนี้",
+      "transliteration": "Mai pen rai na, roerm lek lek wan-nee",
+      "category": "Purpose",
+      "generated_at": "2026-12-24T06:08:09.286545"
     }
   ],
-  "last_updated": "2026-12-23T21:23:23.496607"
+  "last_updated": "2026-12-24T06:08:09.286548"
 }
