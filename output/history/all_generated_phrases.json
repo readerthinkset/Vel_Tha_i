@@ -9841,7 +9841,28 @@
       "transliteration": "Khop khun thi sa-lae wa-lae lae tang-jai chuay na",
       "category": "Gratitude",
       "generated_at": "2026-12-25T15:50:20.951080"
+    },
+    {
+      "english": "I really want to say sorry.",
+      "thai": "เราขอโทษจริงๆ นะ",
+      "transliteration": "Rao kho thot jing jing na",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:22:08.454114"
+    },
+    {
+      "english": "I messed up, I’m sorry.",
+      "thai": "เราทำพลาด ขอโทษนะ",
+      "transliteration": "Rao tham phlat kho thot na",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:22:08.454128"
+    },
+    {
+      "english": "I shouldn’t have reacted like that.",
+      "thai": "เราไม่น่าจะตอบโต้แบบนั้นเลย",
+      "transliteration": "Rao mai naa ja tobtor baep nan loei",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:22:08.454130"
     }
   ],
-  "last_updated": "2026-12-25T15:50:20.951082"
+  "last_updated": "2026-12-25T21:22:08.454131"
 }
