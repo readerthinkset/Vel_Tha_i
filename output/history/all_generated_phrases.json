@@ -9799,7 +9799,28 @@
       "transliteration": "Tham phid dai na mai tong khriat",
       "category": "Motivation",
       "generated_at": "2026-12-24T21:20:51.719488"
+    },
+    {
+      "english": "Good morning, I need help, please.",
+      "thai": "สวัสดีตอนเช้าค่ะ ขอความช่วยเหลือหน่อยนะคะ",
+      "transliteration": "Sà-wàt-dii dtawn-chée kâ khǎaw khwaam-chûuai-lǐea nà kâ",
+      "category": "Travel",
+      "generated_at": "2026-12-25T06:02:39.076369"
+    },
+    {
+      "english": "I’d like some water, please.",
+      "thai": "ขอน้ำหน่อยค่ะ",
+      "transliteration": "Khǎaw náam nòi kâ",
+      "category": "Travel",
+      "generated_at": "2026-12-25T06:02:39.076381"
+    },
+    {
+      "english": "Do you have change for a hundred?",
+      "thai": "มีทอนเงินร้อยไหมคะ",
+      "transliteration": "Mii-thaawn-ngern-róoy mǎi kâ",
+      "category": "Travel",
+      "generated_at": "2026-12-25T06:02:39.076382"
     }
   ],
-  "last_updated": "2026-12-24T21:20:51.719490"
+  "last_updated": "2026-12-25T06:02:39.076384"
 }
