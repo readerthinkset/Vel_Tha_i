@@ -9820,7 +9820,28 @@
       "transliteration": "Mii-thaawn-ngern-róoy mǎi kâ",
       "category": "Travel",
       "generated_at": "2026-12-25T06:02:39.076382"
+    },
+    {
+      "english": "Thank you, I really needed this.",
+      "thai": "ขอบคุณมากนะ, ฉันต้องการจริงๆ",
+      "transliteration": "Khop khun mak na, chan tongkaan jing-jing",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T15:50:20.951063"
+    },
+    {
+      "english": "Thanks for taking care of me today.",
+      "thai": "ขอบคุณนะที่ดูแลฉันวันนี้",
+      "transliteration": "Khop khun na thi duu-lae chan wan-ni",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T15:50:20.951077"
+    },
+    {
+      "english": "I’m thankful for your time and effort.",
+      "thai": "ขอบคุณที่สละเวลาและตั้งใจช่วยนะ",
+      "transliteration": "Khop khun thi sa-lae wa-lae lae tang-jai chuay na",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T15:50:20.951080"
     }
   ],
-  "last_updated": "2026-12-25T06:02:39.076384"
+  "last_updated": "2026-12-25T15:50:20.951082"
 }
