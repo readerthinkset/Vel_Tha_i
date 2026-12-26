@@ -9862,7 +9862,28 @@
       "transliteration": "Rao mai naa ja tobtor baep nan loei",
       "category": "Forgiveness",
       "generated_at": "2026-12-25T21:22:08.454130"
+    },
+    {
+      "english": "What time does this open?",
+      "thai": "ร้านนี้เปิดกี่โมงครับ",
+      "transliteration": "Raan ni bpèrt gì mong khrap",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T05:55:40.706665"
+    },
+    {
+      "english": "Do you have it in stock?",
+      "thai": "มีของไหมครับ",
+      "transliteration": "Mee khong mai khrap",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T05:55:40.706678"
+    },
+    {
+      "english": "Wait a moment, please.",
+      "thai": "รอสักครู่นะครับ",
+      "transliteration": "Roh-sàk-khrue-na khrap",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T05:55:40.706679"
     }
   ],
-  "last_updated": "2026-12-25T21:22:08.454131"
+  "last_updated": "2026-12-26T05:55:40.706681"
 }
