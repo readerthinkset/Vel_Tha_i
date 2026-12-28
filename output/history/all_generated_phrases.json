@@ -10009,7 +10009,28 @@
       "transliteration": "Kâo-dii na, jai bao-khuen loei",
       "category": "Joy",
       "generated_at": "2026-12-28T06:38:03.972030"
+    },
+    {
+      "english": "Breathe in, then settle your weight.",
+      "thai": "หายใจเข้า, แล้วค่อยลงน้ำหนัก",
+      "transliteration": "Haychai khao, laeo khoi long nam-nak",
+      "category": "Balance",
+      "generated_at": "2026-12-28T19:14:28.507843"
+    },
+    {
+      "english": "Keep your feet steady, don’t fight it.",
+      "thai": "ยืนให้เท้านิ่งๆ, อย่าฝืน",
+      "transliteration": "Yuen hai thao ning-ning, ya faun",
+      "category": "Balance",
+      "generated_at": "2026-12-28T19:14:28.507856"
+    },
+    {
+      "english": "Let your body relax, stay upright.",
+      "thai": "ปล่อยให้ตัวสบาย, ยืนให้ตรง",
+      "transliteration": "Ploy hai tua sabai, yuen hai trong",
+      "category": "Balance",
+      "generated_at": "2026-12-28T19:14:28.507857"
     }
   ],
-  "last_updated": "2026-12-28T06:38:03.972032"
+  "last_updated": "2026-12-28T19:14:28.507858"
 }
