@@ -9988,7 +9988,28 @@
       "transliteration": "Kao tor pai ik nit ao khae ni kon",
       "category": "Courage",
       "generated_at": "2026-12-27T20:43:18.854368"
+    },
+    {
+      "english": "I’m really grateful, and I’m smiling.",
+      "thai": "ขอบคุณจริงๆนะ, ยิ้มเลย",
+      "transliteration": "Khobkhun jing-jing na, yim loei",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:38:03.972018"
+    },
+    {
+      "english": "I’m calm now, everything feels okay.",
+      "thai": "ตอนนี้ใจนิ่งแล้ว, ทุกอย่างโอเค",
+      "transliteration": "Tôn-níi jai níng laew, thúk-yang okh-é",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:38:03.972028"
+    },
+    {
+      "english": "Good news, my heart feels lighter.",
+      "thai": "ข่าวดีนะ, ใจเบาขึ้นเลย",
+      "transliteration": "Kâo-dii na, jai bao-khuen loei",
+      "category": "Joy",
+      "generated_at": "2026-12-28T06:38:03.972030"
     }
   ],
-  "last_updated": "2026-12-27T20:43:18.854370"
+  "last_updated": "2026-12-28T06:38:03.972032"
 }
