@@ -10030,7 +10030,28 @@
       "transliteration": "Ploy hai tua sabai, yuen hai trong",
       "category": "Balance",
       "generated_at": "2026-12-28T19:14:28.507857"
+    },
+    {
+      "english": "I breathe, and I calm down.",
+      "thai": "ฉันหายใจ แล้วค่อยๆ ใจเย็นลง",
+      "transliteration": "Chan hai jai, laew khoi khoi jai yen long",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T00:39:49.205624"
+    },
+    {
+      "english": "It’s okay, I can handle this.",
+      "thai": "ไม่เป็นไร เดี๋ยวฉันก็จัดการไหว",
+      "transliteration": "Mai pen rai, diao chan ko jat gaan wai",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T00:39:49.205636"
+    },
+    {
+      "english": "Let it be, no need to fight.",
+      "thai": "ปล่อยไป ไม่ต้องฝืนสู้",
+      "transliteration": "Ploi pai, mai tong feun soo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-29T00:39:49.205638"
     }
   ],
-  "last_updated": "2026-12-28T19:14:28.507858"
+  "last_updated": "2026-12-29T00:39:49.205640"
 }
