@@ -10093,7 +10093,28 @@
       "transliteration": "Roem jang tee mee yoo, mai tong ro hai phrom",
       "category": "Creativity",
       "generated_at": "2026-12-29T16:38:29.998071"
+    },
+    {
+      "english": "Good morning, did you sleep well?",
+      "thai": "สวัสดีตอนเช้า, นอนหลับสบายไหม?",
+      "transliteration": "Sawatdee ton chao, non lueap sabai mai?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T22:15:43.696896"
+    },
+    {
+      "english": "Hi! How’s everything going today?",
+      "thai": "สวัสดี, วันนี้เป็นไงบ้าง?",
+      "transliteration": "Sawatdee, wan ni pen ngai baang?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T22:15:43.696912"
+    },
+    {
+      "english": "Hey, long time—what have you been up to?",
+      "thai": "เฮ้ย, หายไปนานเลยนะ ตอนนี้ทำอะไรอยู่?",
+      "transliteration": "Heuy, hai pai nan loei na, ton ni tham arai yoo?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T22:15:43.696915"
     }
   ],
-  "last_updated": "2026-12-29T16:38:29.998074"
+  "last_updated": "2026-12-29T22:15:43.696917"
 }
