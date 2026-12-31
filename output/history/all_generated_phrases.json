@@ -10177,7 +10177,28 @@
       "transliteration": "Phuut di di na, yaa thoot kan",
       "category": "Kindness",
       "generated_at": "2026-12-30T22:11:42.967178"
+    },
+    {
+      "english": "How long will it take?",
+      "thai": "ใช้เวลานานไหมคะ",
+      "transliteration": "Chái welaa naan mái khá",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T06:25:22.668609"
+    },
+    {
+      "english": "Do you have takeout?",
+      "thai": "เอากลับได้ไหมคะ",
+      "transliteration": "Ao glàp dâi mái khà",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T06:25:22.668621"
+    },
+    {
+      "english": "Can I sit by the window?",
+      "thai": "ขอนั่งโต๊ะริมหน้าต่างได้ไหม",
+      "transliteration": "Kho nâing tâo rim nâa táang dâi mái",
+      "category": "Restaurant",
+      "generated_at": "2026-12-31T06:25:22.668623"
     }
   ],
-  "last_updated": "2026-12-30T22:11:42.967180"
+  "last_updated": "2026-12-31T06:25:22.668625"
 }
