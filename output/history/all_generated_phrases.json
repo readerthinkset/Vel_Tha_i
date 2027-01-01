@@ -10240,7 +10240,28 @@
       "transliteration": "Man yaak g-yang bpai toe",
       "category": "Strength",
       "generated_at": "2026-12-31T21:54:43.470061"
+    },
+    {
+      "english": "Check in with yourself, right now.",
+      "thai": "เช็กใจตัวเองตอนนี้นะ",
+      "transliteration": "Chœk jai tua-eng dton-ni na",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T06:58:04.641290"
+    },
+    {
+      "english": "Feel your breath, then let go.",
+      "thai": "หายใจเข้าออก แล้วค่อยปล่อย",
+      "transliteration": "Haai jai khao-ok lɛ̂o khɔ̂i plòi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T06:58:04.641308"
+    },
+    {
+      "english": "Notice sounds, then come back gently.",
+      "thai": "ได้ยินเสียง แล้วค่อยกลับมาอีก",
+      "transliteration": "Dâai yin sǐiang lɛ̂o khɔ̂i glàp maa ìik",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T06:58:04.641311"
     }
   ],
-  "last_updated": "2026-12-31T21:54:43.470063"
+  "last_updated": "2027-01-01T06:58:04.641313"
 }
