@@ -10282,7 +10282,28 @@
       "transliteration": "Mai wa muea rai thoe ma chuai chan somoe",
       "category": "Friendship",
       "generated_at": "2027-01-01T16:49:57.359278"
+    },
+    {
+      "english": "Please help, I’m being chased.",
+      "thai": "ช่วยด้วยค่ะ ฉันโดนไล่ตาม",
+      "transliteration": "Chûay dûay khà chăn dòen lai dtam",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T22:19:12.002608"
+    },
+    {
+      "english": "Please call the police for me.",
+      "thai": "โทรแจ้งตำรวจให้หน่อยนะ",
+      "transliteration": "Toh raeng dtam rúat hâi nùuy ná",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T22:19:12.002624"
+    },
+    {
+      "english": "Can you call an ambulance, please?",
+      "thai": "ช่วยเรียกรถพยาบาลให้หน่อยได้ไหม",
+      "transliteration": "Chûay rîi yáek rot pha yaa baan hâi nùuy dâi mái",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T22:19:12.002626"
     }
   ],
-  "last_updated": "2027-01-01T16:49:57.359280"
+  "last_updated": "2027-01-01T22:19:12.002628"
 }
