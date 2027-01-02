@@ -10303,7 +10303,28 @@
       "transliteration": "Chûay rîi yáek rot pha yaa baan hâi nùuy dâi mái",
       "category": "Emergency",
       "generated_at": "2027-01-01T22:19:12.002626"
+    },
+    {
+      "english": "Keep trying, even if you feel stuck.",
+      "thai": "ลองต่อไปนะ แม้จะติดอยู่",
+      "transliteration": "Long to pai na, mae ja tit yu",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:19:50.629310"
+    },
+    {
+      "english": "Mistakes happen, just don’t freeze.",
+      "thai": "พลาดได้ แต่อย่าหยุดนิ่ง",
+      "transliteration": "Phlat dai, a rope yut ning",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:19:50.629338"
+    },
+    {
+      "english": "Take a breath, then start again.",
+      "thai": "หายใจนิดนึง แล้วเริ่มใหม่",
+      "transliteration": "Hai jai nit nueng, laew roem mai",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T06:19:50.629340"
     }
   ],
-  "last_updated": "2027-01-01T22:19:12.002628"
+  "last_updated": "2027-01-02T06:19:50.629342"
 }
